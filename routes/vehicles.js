@@ -5,7 +5,7 @@ const router = express.Router();
 
 const pool = new Pool({ connectionString: process.env.DATABASE_URL });
 
-router.get('/', authenticateToken, async (req, res) => {
+router.get('/', async (req, res) => {
   try {
     const result = await pool.query('SELECT id, registration_number, model, capacity, status, assigned_driver_id, assigned_route_id FROM vehicles ORDER BY created_at DESC');
     res.json({ vehicles: result.rows });

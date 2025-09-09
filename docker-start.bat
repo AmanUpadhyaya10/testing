@@ -78,3 +78,4 @@ echo.
 echo 🛑 To stop the database services, run: docker-compose down
 echo.
 pause
+

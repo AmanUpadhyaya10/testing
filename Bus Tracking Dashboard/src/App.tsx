@@ -1,3 +1,4 @@
+import React from "react";
 import { useState, useEffect } from "react";
 import { BusCard } from "./components/BusCard";
 import { RouteMap } from "./components/RouteMap";
@@ -7,8 +8,8 @@ import { DashboardHeader } from "./components/DashboardHeader";
 import { JourneyPlanner } from "./components/JourneyPlanner";
 import { SplashScreen } from "./components/SplashScreen";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "./components/ui/tabs";
-import { toast } from "sonner@2.0.3";
-import { motion } from "motion/react";
+import { toast } from "sonner";
+import { motion } from "framer-motion";
 import { apiService } from "./services/api";
 import { socketService } from "./services/socket";
 
@@ -53,7 +54,7 @@ const transformVehicleToBus = (vehicle: any, trip?: any, driver?: any, location?
 };
 
 export default function App() {
-  const [buses, setBuses] = useState<Bus[]>([]);
+  const [buses, setBuses] = useState([] as Bus[]);
   const [selectedStatus, setSelectedStatus] = useState('all');
   const [selectedRoute, setSelectedRoute] = useState('all');
   const [searchTerm, setSearchTerm] = useState('');
@@ -61,7 +62,7 @@ export default function App() {
   const [isRefreshing, setIsRefreshing] = useState(false);
   const [showSplash, setShowSplash] = useState(true);
   const [isLoading, setIsLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const [error, setError] = useState(null as string | null);
 
   // Show splash screen initially
   const handleSplashComplete = () => {
@@ -190,7 +191,7 @@ export default function App() {
   };
 
   // Get unique routes
-  const routes = Array.from(new Set(buses.map(bus => bus.route))).sort();
+  const routes = Array.from(new Set<string>(buses.map(bus => bus.route))).sort();
 
   const handleRefresh = async () => {
     setIsRefreshing(true);
@@ -289,11 +290,12 @@ export default function App() {
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {filteredBuses.length > 0 ? (
                   filteredBuses.map(bus => (
-                    <BusCard
-                      key={bus.id}
-                      bus={bus}
-                      onTrack={handleTrackBus}
-                    />
+                    <div key={bus.id}>
+                      <BusCard
+                        bus={bus}
+                        onTrack={handleTrackBus}
+                      />
+                    </div>
                   ))
                 ) : (
                   <div className="col-span-full text-center py-12 text-muted-foreground">

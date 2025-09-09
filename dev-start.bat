@@ -51,3 +51,4 @@ echo ⚠️  Note: Make sure PostgreSQL and Redis are running locally
 echo    or use Docker for database services only.
 echo.
 pause
+

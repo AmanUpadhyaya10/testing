@@ -1,7 +1,5 @@
-version: '3.8'
-
 services:
-  # PostgreSQL with PostGIS
+  # PostgreSQL
   postgres:
     image: postgis/postgis:15-3.3
     container_name: safar_sathi_db
@@ -10,7 +8,6 @@ services:
       POSTGRES_DB: safar_sathi
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres123
-      PGDATA: /var/lib/postgresql/data/pgdata
     ports:
       - "5432:5432"
     volumes:
@@ -24,7 +21,7 @@ services:
       timeout: 10s
       retries: 5
 
-  # Redis for caching and pub/sub
+  # Redis
   redis:
     image: redis:7.2-alpine
     container_name: safar_sathi_redis
@@ -42,12 +39,12 @@ services:
       timeout: 10s
       retries: 5
 
-  # Backend API Server
-  backend:
-    build: 
+  # Backend API
+  app:
+    build:
       context: .
       dockerfile: Dockerfile
-    container_name: safar_sathi_backend
+    container_name: safar_sathi_api
     restart: unless-stopped
     ports:
       - "5000:5000"
@@ -58,7 +55,7 @@ services:
       REDIS_HOST: redis
       REDIS_PORT: 6379
       REDIS_PASSWORD: redis123
-      JWT_SECRET: your-super-secret-jwt-key-here-minimum-32-characters-for-production
+      JWT_SECRET: your-super-secret-jwt-key-here
       FRONTEND_URL: http://localhost:3000
       ALLOWED_ORIGINS: http://localhost:3000,http://localhost:5173
     volumes:
@@ -77,96 +74,24 @@ services:
       timeout: 10s
       retries: 5
 
-  # Frontend (Development)
+  # Frontend React app
   frontend:
     build:
-      context: ./frontend
-      dockerfile: Dockerfile.dev
+      context: ./Bus Tracking Dashboard
+      dockerfile: Dockerfile
     container_name: safar_sathi_frontend
     restart: unless-stopped
     ports:
       - "3000:3000"
-    environment:
-      REACT_APP_API_URL: http://localhost:5000/api
-      REACT_APP_SOCKET_URL: http://localhost:5000
-      REACT_APP_MAP_CENTER_LAT: 30.3165
-      REACT_APP_MAP_CENTER_LNG: 78.0322
-      CHOKIDAR_USEPOLLING: true
-    volumes:
-      - ./frontend:/app
-      - /app/node_modules
     networks:
       - safar_sathi_network
     depends_on:
-      - backend
+      - app
 
-  # Nginx Reverse Proxy (Production)
-  nginx:
-    image: nginx:alpine
-    container_name: safar_sathi_nginx
-    restart: unless-stopped
-    ports:
-      - "80:80"
-      - "443:443"
-    volumes:
-      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
-      - ./nginx/ssl:/etc/nginx/ssl:ro
-      - ./frontend/dist:/usr/share/nginx/html
-    networks:
-      - safar_sathi_network
-    depends_on:
-      - backend
-      - frontend
-    profiles:
-      - production
-
-  # Monitoring with Prometheus (Optional)
-  prometheus:
-    image: prom/prometheus:latest
-    container_name: safar_sathi_prometheus
-    restart: unless-stopped
-    ports:
-      - "9090:9090"
-    volumes:
-      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
-      - prometheus_data:/prometheus
-    networks:
-      - safar_sathi_network
-    profiles:
-      - monitoring
-
-  # Grafana for dashboards (Optional)
-  grafana:
-    image: grafana/grafana:latest
-    container_name: safar_sathi_grafana
-    restart: unless-stopped
-    ports:
-      - "3001:3000"
-    environment:
-      GF_SECURITY_ADMIN_PASSWORD: admin123
-    volumes:
-      - grafana_data:/var/lib/grafana
-      - ./monitoring/grafana:/etc/grafana/provisioning
-    networks:
-      - safar_sathi_network
-    profiles:
-      - monitoring
-
-# Named volumes for data persistence
 volumes:
   postgres_data:
-    driver: local
   redis_data:
-    driver: local
-  prometheus_data:
-    driver: local
-  grafana_data:
-    driver: local
 
-# Custom network
 networks:
   safar_sathi_network:
     driver: bridge
-    ipam:
-      config:
-        - subnet: 172.20.0.0/16

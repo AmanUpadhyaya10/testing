@@ -5,7 +5,7 @@ const router = express.Router();
 
 const pool = new Pool({ connectionString: process.env.DATABASE_URL });
 
-router.get('/', authenticateToken, async (req, res) => {
+router.get('/', async (req, res) => {
   try {
     const result = await pool.query(
       `SELECT t.*, v.registration_number, r.name as route_name

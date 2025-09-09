@@ -75,3 +75,4 @@ echo.
 echo 🛑 To stop the services, run: docker-compose down
 echo.
 pause
+
