@@ -1,0 +1,622 @@
+2025-09-09 10:36:10:3610 [[31merror[39m]: [31munhandledRejection: WRONGPASS invalid username-password pair or user is disabled.[39m
+[31mReplyError: WRONGPASS invalid username-password pair or user is disabled.[39m
+[31m    at parseError (C:\Users\91875\Documents\Safar Sathi\node_modules\redis-parser\lib\parser.js:179:12)[39m
+[31m    at parseType (C:\Users\91875\Documents\Safar Sathi\node_modules\redis-parser\lib\parser.js:302:14)[39m {
+  "error": {
+    "command": {
+      "name": "auth",
+      "args": [
+        "Aman"
+      ]
+    }
+  },
+  "stack": "ReplyError: WRONGPASS invalid username-password pair or user is disabled.\n    at parseError (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\redis-parser\\lib\\parser.js:179:12)\n    at parseType (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\redis-parser\\lib\\parser.js:302:14)",
+  "rejection": true,
+  "date": "Tue Sep 09 2025 10:36:10 GMT+0530 (India Standard Time)",
+  "process": {
+    "pid": 30552,
+    "uid": null,
+    "gid": null,
+    "cwd": "C:\\Users\\91875\\Documents\\Safar Sathi",
+    "execPath": "C:\\Program Files\\nodejs\\node.exe",
+    "version": "v22.19.0",
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\91875\\Documents\\Safar Sathi\\app.js"
+    ],
+    "memoryUsage": {
+      "rss": 74211328,
+      "heapTotal": 33832960,
+      "heapUsed": 21002832,
+      "external": 2502376,
+      "arrayBuffers": 51683
+    }
+  },
+  "os": {
+    "loadavg": [
+      0,
+      0,
+      0
+    ],
+    "uptime": 300643.406
+  },
+  "trace": [
+    {
+      "column": 12,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\redis-parser\\lib\\parser.js",
+      "function": "parseError",
+      "line": 179,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 14,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\redis-parser\\lib\\parser.js",
+      "function": "parseType",
+      "line": 302,
+      "method": null,
+      "native": false
+    }
+  ]
+}
+2025-09-09 10:36:44:3644 [[31merror[39m]: [31munhandledRejection: WRONGPASS invalid username-password pair or user is disabled.[39m
+[31mReplyError: WRONGPASS invalid username-password pair or user is disabled.[39m
+[31m    at parseError (C:\Users\91875\Documents\Safar Sathi\node_modules\redis-parser\lib\parser.js:179:12)[39m
+[31m    at parseType (C:\Users\91875\Documents\Safar Sathi\node_modules\redis-parser\lib\parser.js:302:14)[39m {
+  "error": {
+    "command": {
+      "name": "auth",
+      "args": [
+        "Aman"
+      ]
+    }
+  },
+  "stack": "ReplyError: WRONGPASS invalid username-password pair or user is disabled.\n    at parseError (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\redis-parser\\lib\\parser.js:179:12)\n    at parseType (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\redis-parser\\lib\\parser.js:302:14)",
+  "rejection": true,
+  "date": "Tue Sep 09 2025 10:36:44 GMT+0530 (India Standard Time)",
+  "process": {
+    "pid": 31592,
+    "uid": null,
+    "gid": null,
+    "cwd": "C:\\Users\\91875\\Documents\\Safar Sathi",
+    "execPath": "C:\\Program Files\\nodejs\\node.exe",
+    "version": "v22.19.0",
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\91875\\Documents\\Safar Sathi\\app.js"
+    ],
+    "memoryUsage": {
+      "rss": 67842048,
+      "heapTotal": 33832960,
+      "heapUsed": 21396448,
+      "external": 2502376,
+      "arrayBuffers": 51683
+    }
+  },
+  "os": {
+    "loadavg": [
+      0,
+      0,
+      0
+    ],
+    "uptime": 300677
+  },
+  "trace": [
+    {
+      "column": 12,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\redis-parser\\lib\\parser.js",
+      "function": "parseError",
+      "line": 179,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 14,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\redis-parser\\lib\\parser.js",
+      "function": "parseType",
+      "line": 302,
+      "method": null,
+      "native": false
+    }
+  ]
+}
+2025-09-09 10:38:26:3826 [[31merror[39m]: [31munhandledRejection: WRONGPASS invalid username-password pair or user is disabled.[39m
+[31mReplyError: WRONGPASS invalid username-password pair or user is disabled.[39m
+[31m    at parseError (C:\Users\91875\Documents\Safar Sathi\node_modules\redis-parser\lib\parser.js:179:12)[39m
+[31m    at parseType (C:\Users\91875\Documents\Safar Sathi\node_modules\redis-parser\lib\parser.js:302:14)[39m {
+  "error": {
+    "command": {
+      "name": "auth",
+      "args": [
+        "Aman"
+      ]
+    }
+  },
+  "stack": "ReplyError: WRONGPASS invalid username-password pair or user is disabled.\n    at parseError (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\redis-parser\\lib\\parser.js:179:12)\n    at parseType (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\redis-parser\\lib\\parser.js:302:14)",
+  "rejection": true,
+  "date": "Tue Sep 09 2025 10:38:26 GMT+0530 (India Standard Time)",
+  "process": {
+    "pid": 19884,
+    "uid": null,
+    "gid": null,
+    "cwd": "C:\\Users\\91875\\Documents\\Safar Sathi",
+    "execPath": "C:\\Program Files\\nodejs\\node.exe",
+    "version": "v22.19.0",
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\91875\\Documents\\Safar Sathi\\app.js"
+    ],
+    "memoryUsage": {
+      "rss": 64929792,
+      "heapTotal": 34095104,
+      "heapUsed": 20893040,
+      "external": 2502376,
+      "arrayBuffers": 51683
+    }
+  },
+  "os": {
+    "loadavg": [
+      0,
+      0,
+      0
+    ],
+    "uptime": 300778.656
+  },
+  "trace": [
+    {
+      "column": 12,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\redis-parser\\lib\\parser.js",
+      "function": "parseError",
+      "line": 179,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 14,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\redis-parser\\lib\\parser.js",
+      "function": "parseType",
+      "line": 302,
+      "method": null,
+      "native": false
+    }
+  ]
+}
+2025-09-09 10:40:18:4018 [[31merror[39m]: [31munhandledRejection: WRONGPASS invalid username-password pair or user is disabled.[39m
+[31mReplyError: WRONGPASS invalid username-password pair or user is disabled.[39m
+[31m    at parseError (C:\Users\91875\Documents\Safar Sathi\node_modules\redis-parser\lib\parser.js:179:12)[39m
+[31m    at parseType (C:\Users\91875\Documents\Safar Sathi\node_modules\redis-parser\lib\parser.js:302:14)[39m {
+  "error": {
+    "command": {
+      "name": "auth",
+      "args": [
+        "Aman"
+      ]
+    }
+  },
+  "stack": "ReplyError: WRONGPASS invalid username-password pair or user is disabled.\n    at parseError (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\redis-parser\\lib\\parser.js:179:12)\n    at parseType (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\redis-parser\\lib\\parser.js:302:14)",
+  "rejection": true,
+  "date": "Tue Sep 09 2025 10:40:18 GMT+0530 (India Standard Time)",
+  "process": {
+    "pid": 28928,
+    "uid": null,
+    "gid": null,
+    "cwd": "C:\\Users\\91875\\Documents\\Safar Sathi",
+    "execPath": "C:\\Program Files\\nodejs\\node.exe",
+    "version": "v22.19.0",
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\91875\\Documents\\Safar Sathi\\app.js"
+    ],
+    "memoryUsage": {
+      "rss": 65413120,
+      "heapTotal": 34095104,
+      "heapUsed": 20990592,
+      "external": 2502370,
+      "arrayBuffers": 51677
+    }
+  },
+  "os": {
+    "loadavg": [
+      0,
+      0,
+      0
+    ],
+    "uptime": 300891.296
+  },
+  "trace": [
+    {
+      "column": 12,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\redis-parser\\lib\\parser.js",
+      "function": "parseError",
+      "line": 179,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 14,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\redis-parser\\lib\\parser.js",
+      "function": "parseType",
+      "line": 302,
+      "method": null,
+      "native": false
+    }
+  ]
+}
+2025-09-09 10:44:17:4417 [[31merror[39m]: [31munhandledRejection: Stream isn't writeable and enableOfflineQueue options is false[39m
+[31mError: Stream isn't writeable and enableOfflineQueue options is false[39m
+[31m    at EventEmitter.sendCommand (C:\Users\91875\Documents\Safar Sathi\node_modules\ioredis\built\Redis.js:363:32)[39m
+[31m    at EventEmitter.psubscribe (C:\Users\91875\Documents\Safar Sathi\node_modules\ioredis\built\utils\Commander.js:90:25)[39m
+[31m    at new RedisAdapter (C:\Users\91875\Documents\Safar Sathi\node_modules\@socket.io\redis-adapter\dist\index.js:99:28)[39m
+[31m    at new <anonymous> (C:\Users\91875\Documents\Safar Sathi\node_modules\@socket.io\redis-adapter\dist\index.js:49:16)[39m
+[31m    at Namespace._initAdapter (C:\Users\91875\Documents\Safar Sathi\node_modules\socket.io\dist\namespace.js:99:24)[39m
+[31m    at Server.adapter (C:\Users\91875\Documents\Safar Sathi\node_modules\socket.io\dist\index.js:188:17)[39m
+[31m    at Object.<anonymous> (C:\Users\91875\Documents\Safar Sathi\app.js:40:4)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1706:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1839:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1441:32)[39m {
+  "error": {},
+  "stack": "Error: Stream isn't writeable and enableOfflineQueue options is false\n    at EventEmitter.sendCommand (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\ioredis\\built\\Redis.js:363:32)\n    at EventEmitter.psubscribe (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\ioredis\\built\\utils\\Commander.js:90:25)\n    at new RedisAdapter (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\@socket.io\\redis-adapter\\dist\\index.js:99:28)\n    at new <anonymous> (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\@socket.io\\redis-adapter\\dist\\index.js:49:16)\n    at Namespace._initAdapter (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\socket.io\\dist\\namespace.js:99:24)\n    at Server.adapter (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\socket.io\\dist\\index.js:188:17)\n    at Object.<anonymous> (C:\\Users\\91875\\Documents\\Safar Sathi\\app.js:40:4)\n    at Module._compile (node:internal/modules/cjs/loader:1706:14)\n    at Object..js (node:internal/modules/cjs/loader:1839:10)\n    at Module.load (node:internal/modules/cjs/loader:1441:32)",
+  "rejection": true,
+  "date": "Tue Sep 09 2025 10:44:17 GMT+0530 (India Standard Time)",
+  "process": {
+    "pid": 10012,
+    "uid": null,
+    "gid": null,
+    "cwd": "C:\\Users\\91875\\Documents\\Safar Sathi",
+    "execPath": "C:\\Program Files\\nodejs\\node.exe",
+    "version": "v22.19.0",
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\91875\\Documents\\Safar Sathi\\app.js"
+    ],
+    "memoryUsage": {
+      "rss": 67317760,
+      "heapTotal": 33832960,
+      "heapUsed": 20456568,
+      "external": 2502278,
+      "arrayBuffers": 51579
+    }
+  },
+  "os": {
+    "loadavg": [
+      0,
+      0,
+      0
+    ],
+    "uptime": 301130.25
+  },
+  "trace": [
+    {
+      "column": 32,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\ioredis\\built\\Redis.js",
+      "function": "EventEmitter.sendCommand",
+      "line": 363,
+      "method": "sendCommand",
+      "native": false
+    },
+    {
+      "column": 25,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\ioredis\\built\\utils\\Commander.js",
+      "function": "EventEmitter.psubscribe",
+      "line": 90,
+      "method": "psubscribe",
+      "native": false
+    },
+    {
+      "column": 28,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\@socket.io\\redis-adapter\\dist\\index.js",
+      "function": "new RedisAdapter",
+      "line": 99,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 16,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\@socket.io\\redis-adapter\\dist\\index.js",
+      "function": "new <anonymous>",
+      "line": 49,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 24,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\socket.io\\dist\\namespace.js",
+      "function": "Namespace._initAdapter",
+      "line": 99,
+      "method": "_initAdapter",
+      "native": false
+    },
+    {
+      "column": 17,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\socket.io\\dist\\index.js",
+      "function": "Server.adapter",
+      "line": 188,
+      "method": "adapter",
+      "native": false
+    },
+    {
+      "column": 4,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\app.js",
+      "function": null,
+      "line": 40,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 14,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "Module._compile",
+      "line": 1706,
+      "method": "_compile",
+      "native": false
+    },
+    {
+      "column": 10,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "Object..js",
+      "line": 1839,
+      "method": ".js",
+      "native": false
+    },
+    {
+      "column": 32,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "Module.load",
+      "line": 1441,
+      "method": "load",
+      "native": false
+    }
+  ]
+}
+2025-09-09 10:44:21:4421 [[31merror[39m]: [31munhandledRejection: Stream isn't writeable and enableOfflineQueue options is false[39m
+[31mError: Stream isn't writeable and enableOfflineQueue options is false[39m
+[31m    at EventEmitter.sendCommand (C:\Users\91875\Documents\Safar Sathi\node_modules\ioredis\built\Redis.js:363:32)[39m
+[31m    at EventEmitter.psubscribe (C:\Users\91875\Documents\Safar Sathi\node_modules\ioredis\built\utils\Commander.js:90:25)[39m
+[31m    at new RedisAdapter (C:\Users\91875\Documents\Safar Sathi\node_modules\@socket.io\redis-adapter\dist\index.js:99:28)[39m
+[31m    at new <anonymous> (C:\Users\91875\Documents\Safar Sathi\node_modules\@socket.io\redis-adapter\dist\index.js:49:16)[39m
+[31m    at Namespace._initAdapter (C:\Users\91875\Documents\Safar Sathi\node_modules\socket.io\dist\namespace.js:99:24)[39m
+[31m    at Server.adapter (C:\Users\91875\Documents\Safar Sathi\node_modules\socket.io\dist\index.js:188:17)[39m
+[31m    at Object.<anonymous> (C:\Users\91875\Documents\Safar Sathi\app.js:40:4)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1706:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1839:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1441:32)[39m {
+  "error": {},
+  "stack": "Error: Stream isn't writeable and enableOfflineQueue options is false\n    at EventEmitter.sendCommand (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\ioredis\\built\\Redis.js:363:32)\n    at EventEmitter.psubscribe (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\ioredis\\built\\utils\\Commander.js:90:25)\n    at new RedisAdapter (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\@socket.io\\redis-adapter\\dist\\index.js:99:28)\n    at new <anonymous> (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\@socket.io\\redis-adapter\\dist\\index.js:49:16)\n    at Namespace._initAdapter (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\socket.io\\dist\\namespace.js:99:24)\n    at Server.adapter (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\socket.io\\dist\\index.js:188:17)\n    at Object.<anonymous> (C:\\Users\\91875\\Documents\\Safar Sathi\\app.js:40:4)\n    at Module._compile (node:internal/modules/cjs/loader:1706:14)\n    at Object..js (node:internal/modules/cjs/loader:1839:10)\n    at Module.load (node:internal/modules/cjs/loader:1441:32)",
+  "rejection": true,
+  "date": "Tue Sep 09 2025 10:44:21 GMT+0530 (India Standard Time)",
+  "process": {
+    "pid": 11428,
+    "uid": null,
+    "gid": null,
+    "cwd": "C:\\Users\\91875\\Documents\\Safar Sathi",
+    "execPath": "C:\\Program Files\\nodejs\\node.exe",
+    "version": "v22.19.0",
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\91875\\Documents\\Safar Sathi\\app.js"
+    ],
+    "memoryUsage": {
+      "rss": 64401408,
+      "heapTotal": 33832960,
+      "heapUsed": 20407144,
+      "external": 2502278,
+      "arrayBuffers": 51579
+    }
+  },
+  "os": {
+    "loadavg": [
+      0,
+      0,
+      0
+    ],
+    "uptime": 301134.14
+  },
+  "trace": [
+    {
+      "column": 32,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\ioredis\\built\\Redis.js",
+      "function": "EventEmitter.sendCommand",
+      "line": 363,
+      "method": "sendCommand",
+      "native": false
+    },
+    {
+      "column": 25,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\ioredis\\built\\utils\\Commander.js",
+      "function": "EventEmitter.psubscribe",
+      "line": 90,
+      "method": "psubscribe",
+      "native": false
+    },
+    {
+      "column": 28,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\@socket.io\\redis-adapter\\dist\\index.js",
+      "function": "new RedisAdapter",
+      "line": 99,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 16,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\@socket.io\\redis-adapter\\dist\\index.js",
+      "function": "new <anonymous>",
+      "line": 49,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 24,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\socket.io\\dist\\namespace.js",
+      "function": "Namespace._initAdapter",
+      "line": 99,
+      "method": "_initAdapter",
+      "native": false
+    },
+    {
+      "column": 17,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\socket.io\\dist\\index.js",
+      "function": "Server.adapter",
+      "line": 188,
+      "method": "adapter",
+      "native": false
+    },
+    {
+      "column": 4,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\app.js",
+      "function": null,
+      "line": 40,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 14,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "Module._compile",
+      "line": 1706,
+      "method": "_compile",
+      "native": false
+    },
+    {
+      "column": 10,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "Object..js",
+      "line": 1839,
+      "method": ".js",
+      "native": false
+    },
+    {
+      "column": 32,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "Module.load",
+      "line": 1441,
+      "method": "load",
+      "native": false
+    }
+  ]
+}
+2025-09-09 10:44:31:4431 [[31merror[39m]: [31munhandledRejection: Stream isn't writeable and enableOfflineQueue options is false[39m
+[31mError: Stream isn't writeable and enableOfflineQueue options is false[39m
+[31m    at EventEmitter.sendCommand (C:\Users\91875\Documents\Safar Sathi\node_modules\ioredis\built\Redis.js:363:32)[39m
+[31m    at EventEmitter.psubscribe (C:\Users\91875\Documents\Safar Sathi\node_modules\ioredis\built\utils\Commander.js:90:25)[39m
+[31m    at new RedisAdapter (C:\Users\91875\Documents\Safar Sathi\node_modules\@socket.io\redis-adapter\dist\index.js:99:28)[39m
+[31m    at new <anonymous> (C:\Users\91875\Documents\Safar Sathi\node_modules\@socket.io\redis-adapter\dist\index.js:49:16)[39m
+[31m    at Namespace._initAdapter (C:\Users\91875\Documents\Safar Sathi\node_modules\socket.io\dist\namespace.js:99:24)[39m
+[31m    at Server.adapter (C:\Users\91875\Documents\Safar Sathi\node_modules\socket.io\dist\index.js:188:17)[39m
+[31m    at Object.<anonymous> (C:\Users\91875\Documents\Safar Sathi\app.js:40:4)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1706:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1839:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1441:32)[39m {
+  "error": {},
+  "stack": "Error: Stream isn't writeable and enableOfflineQueue options is false\n    at EventEmitter.sendCommand (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\ioredis\\built\\Redis.js:363:32)\n    at EventEmitter.psubscribe (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\ioredis\\built\\utils\\Commander.js:90:25)\n    at new RedisAdapter (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\@socket.io\\redis-adapter\\dist\\index.js:99:28)\n    at new <anonymous> (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\@socket.io\\redis-adapter\\dist\\index.js:49:16)\n    at Namespace._initAdapter (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\socket.io\\dist\\namespace.js:99:24)\n    at Server.adapter (C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\socket.io\\dist\\index.js:188:17)\n    at Object.<anonymous> (C:\\Users\\91875\\Documents\\Safar Sathi\\app.js:40:4)\n    at Module._compile (node:internal/modules/cjs/loader:1706:14)\n    at Object..js (node:internal/modules/cjs/loader:1839:10)\n    at Module.load (node:internal/modules/cjs/loader:1441:32)",
+  "rejection": true,
+  "date": "Tue Sep 09 2025 10:44:31 GMT+0530 (India Standard Time)",
+  "process": {
+    "pid": 30644,
+    "uid": null,
+    "gid": null,
+    "cwd": "C:\\Users\\91875\\Documents\\Safar Sathi",
+    "execPath": "C:\\Program Files\\nodejs\\node.exe",
+    "version": "v22.19.0",
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\91875\\Documents\\Safar Sathi\\app.js"
+    ],
+    "memoryUsage": {
+      "rss": 67940352,
+      "heapTotal": 33832960,
+      "heapUsed": 20748960,
+      "external": 2502278,
+      "arrayBuffers": 51585
+    }
+  },
+  "os": {
+    "loadavg": [
+      0,
+      0,
+      0
+    ],
+    "uptime": 301143.718
+  },
+  "trace": [
+    {
+      "column": 32,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\ioredis\\built\\Redis.js",
+      "function": "EventEmitter.sendCommand",
+      "line": 363,
+      "method": "sendCommand",
+      "native": false
+    },
+    {
+      "column": 25,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\ioredis\\built\\utils\\Commander.js",
+      "function": "EventEmitter.psubscribe",
+      "line": 90,
+      "method": "psubscribe",
+      "native": false
+    },
+    {
+      "column": 28,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\@socket.io\\redis-adapter\\dist\\index.js",
+      "function": "new RedisAdapter",
+      "line": 99,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 16,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\@socket.io\\redis-adapter\\dist\\index.js",
+      "function": "new <anonymous>",
+      "line": 49,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 24,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\socket.io\\dist\\namespace.js",
+      "function": "Namespace._initAdapter",
+      "line": 99,
+      "method": "_initAdapter",
+      "native": false
+    },
+    {
+      "column": 17,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\node_modules\\socket.io\\dist\\index.js",
+      "function": "Server.adapter",
+      "line": 188,
+      "method": "adapter",
+      "native": false
+    },
+    {
+      "column": 4,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\app.js",
+      "function": null,
+      "line": 40,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 14,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "Module._compile",
+      "line": 1706,
+      "method": "_compile",
+      "native": false
+    },
+    {
+      "column": 10,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "Object..js",
+      "line": 1839,
+      "method": ".js",
+      "native": false
+    },
+    {
+      "column": 32,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "Module.load",
+      "line": 1441,
+      "method": "load",
+      "native": false
+    }
+  ]
+}

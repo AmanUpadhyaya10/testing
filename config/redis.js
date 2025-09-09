@@ -13,6 +13,9 @@ const redisConfig = {
   connectTimeout: 10000,
   commandTimeout: 5000,
   maxRetriesPerRequest: 3,
+  retryDelayOnFailover: 100,
+  retryDelayOnClusterDown: 300,
+  enableOfflineQueue: false,
 };
 
 const redis = new Redis(redisConfig);

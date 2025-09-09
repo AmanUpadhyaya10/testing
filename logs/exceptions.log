@@ -1,0 +1,276 @@
+2025-09-09 10:56:27:5627 [[31merror[39m]: [31muncaughtException: Cannot find module 'express-validator'[39m
+[31mRequire stack:[39m
+[31m- C:\Users\91875\Documents\Safar Sathi\middleware\auth.js[39m
+[31m- C:\Users\91875\Documents\Safar Sathi\app.js[39m
+[31mError: Cannot find module 'express-validator'[39m
+[31mRequire stack:[39m
+[31m- C:\Users\91875\Documents\Safar Sathi\middleware\auth.js[39m
+[31m- C:\Users\91875\Documents\Safar Sathi\app.js[39m
+[31m    at Function._resolveFilename (node:internal/modules/cjs/loader:1383:15)[39m
+[31m    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)[39m
+[31m    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1192:37)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)[39m
+[31m    at Module.require (node:internal/modules/cjs/loader:1463:12)[39m
+[31m    at require (node:internal/modules/helpers:147:16)[39m
+[31m    at Object.<anonymous> (C:\Users\91875\Documents\Safar Sathi\middleware\auth.js:4:36)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1706:14)[39m {
+  "error": {
+    "code": "MODULE_NOT_FOUND",
+    "requireStack": [
+      "C:\\Users\\91875\\Documents\\Safar Sathi\\middleware\\auth.js",
+      "C:\\Users\\91875\\Documents\\Safar Sathi\\app.js"
+    ]
+  },
+  "stack": "Error: Cannot find module 'express-validator'\nRequire stack:\n- C:\\Users\\91875\\Documents\\Safar Sathi\\middleware\\auth.js\n- C:\\Users\\91875\\Documents\\Safar Sathi\\app.js\n    at Function._resolveFilename (node:internal/modules/cjs/loader:1383:15)\n    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)\n    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)\n    at Function._load (node:internal/modules/cjs/loader:1192:37)\n    at TracingChannel.traceSync (node:diagnostics_channel:322:14)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)\n    at Module.require (node:internal/modules/cjs/loader:1463:12)\n    at require (node:internal/modules/helpers:147:16)\n    at Object.<anonymous> (C:\\Users\\91875\\Documents\\Safar Sathi\\middleware\\auth.js:4:36)\n    at Module._compile (node:internal/modules/cjs/loader:1706:14)",
+  "exception": true,
+  "date": "Tue Sep 09 2025 10:56:27 GMT+0530 (India Standard Time)",
+  "process": {
+    "pid": 26748,
+    "uid": null,
+    "gid": null,
+    "cwd": "C:\\Users\\91875\\Documents\\Safar Sathi",
+    "execPath": "C:\\Program Files\\nodejs\\node.exe",
+    "version": "v22.19.0",
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\91875\\Documents\\Safar Sathi\\app.js"
+    ],
+    "memoryUsage": {
+      "rss": 52461568,
+      "heapTotal": 20807680,
+      "heapUsed": 15363856,
+      "external": 2340963,
+      "arrayBuffers": 18852
+    }
+  },
+  "os": {
+    "loadavg": [
+      0,
+      0,
+      0
+    ],
+    "uptime": 301856.968
+  },
+  "trace": [
+    {
+      "column": 15,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "Function._resolveFilename",
+      "line": 1383,
+      "method": "_resolveFilename",
+      "native": false
+    },
+    {
+      "column": 19,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "defaultResolveImpl",
+      "line": 1025,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 22,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "resolveForCJSWithHooks",
+      "line": 1030,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 37,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "Function._load",
+      "line": 1192,
+      "method": "_load",
+      "native": false
+    },
+    {
+      "column": 14,
+      "file": "node:diagnostics_channel",
+      "function": "TracingChannel.traceSync",
+      "line": 322,
+      "method": "traceSync",
+      "native": false
+    },
+    {
+      "column": 24,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "wrapModuleLoad",
+      "line": 237,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 12,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "Module.require",
+      "line": 1463,
+      "method": "require",
+      "native": false
+    },
+    {
+      "column": 16,
+      "file": "node:internal/modules/helpers",
+      "function": "require",
+      "line": 147,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 36,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\middleware\\auth.js",
+      "function": null,
+      "line": 4,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 14,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "Module._compile",
+      "line": 1706,
+      "method": "_compile",
+      "native": false
+    }
+  ]
+}
+2025-09-09 10:58:26:5826 [[31merror[39m]: [31muncaughtException: Cannot find module 'express-validator'[39m
+[31mRequire stack:[39m
+[31m- C:\Users\91875\Documents\Safar Sathi\middleware\auth.js[39m
+[31m- C:\Users\91875\Documents\Safar Sathi\app.js[39m
+[31mError: Cannot find module 'express-validator'[39m
+[31mRequire stack:[39m
+[31m- C:\Users\91875\Documents\Safar Sathi\middleware\auth.js[39m
+[31m- C:\Users\91875\Documents\Safar Sathi\app.js[39m
+[31m    at Function._resolveFilename (node:internal/modules/cjs/loader:1383:15)[39m
+[31m    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)[39m
+[31m    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1192:37)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)[39m
+[31m    at Module.require (node:internal/modules/cjs/loader:1463:12)[39m
+[31m    at require (node:internal/modules/helpers:147:16)[39m
+[31m    at Object.<anonymous> (C:\Users\91875\Documents\Safar Sathi\middleware\auth.js:4:36)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1706:14)[39m {
+  "error": {
+    "code": "MODULE_NOT_FOUND",
+    "requireStack": [
+      "C:\\Users\\91875\\Documents\\Safar Sathi\\middleware\\auth.js",
+      "C:\\Users\\91875\\Documents\\Safar Sathi\\app.js"
+    ]
+  },
+  "stack": "Error: Cannot find module 'express-validator'\nRequire stack:\n- C:\\Users\\91875\\Documents\\Safar Sathi\\middleware\\auth.js\n- C:\\Users\\91875\\Documents\\Safar Sathi\\app.js\n    at Function._resolveFilename (node:internal/modules/cjs/loader:1383:15)\n    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)\n    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)\n    at Function._load (node:internal/modules/cjs/loader:1192:37)\n    at TracingChannel.traceSync (node:diagnostics_channel:322:14)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)\n    at Module.require (node:internal/modules/cjs/loader:1463:12)\n    at require (node:internal/modules/helpers:147:16)\n    at Object.<anonymous> (C:\\Users\\91875\\Documents\\Safar Sathi\\middleware\\auth.js:4:36)\n    at Module._compile (node:internal/modules/cjs/loader:1706:14)",
+  "exception": true,
+  "date": "Tue Sep 09 2025 10:58:26 GMT+0530 (India Standard Time)",
+  "process": {
+    "pid": 30816,
+    "uid": null,
+    "gid": null,
+    "cwd": "C:\\Users\\91875\\Documents\\Safar Sathi",
+    "execPath": "C:\\Program Files\\nodejs\\node.exe",
+    "version": "v22.19.0",
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\91875\\Documents\\Safar Sathi\\app.js"
+    ],
+    "memoryUsage": {
+      "rss": 54587392,
+      "heapTotal": 20807680,
+      "heapUsed": 15310680,
+      "external": 2340963,
+      "arrayBuffers": 18852
+    }
+  },
+  "os": {
+    "loadavg": [
+      0,
+      0,
+      0
+    ],
+    "uptime": 301976.093
+  },
+  "trace": [
+    {
+      "column": 15,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "Function._resolveFilename",
+      "line": 1383,
+      "method": "_resolveFilename",
+      "native": false
+    },
+    {
+      "column": 19,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "defaultResolveImpl",
+      "line": 1025,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 22,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "resolveForCJSWithHooks",
+      "line": 1030,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 37,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "Function._load",
+      "line": 1192,
+      "method": "_load",
+      "native": false
+    },
+    {
+      "column": 14,
+      "file": "node:diagnostics_channel",
+      "function": "TracingChannel.traceSync",
+      "line": 322,
+      "method": "traceSync",
+      "native": false
+    },
+    {
+      "column": 24,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "wrapModuleLoad",
+      "line": 237,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 12,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "Module.require",
+      "line": 1463,
+      "method": "require",
+      "native": false
+    },
+    {
+      "column": 16,
+      "file": "node:internal/modules/helpers",
+      "function": "require",
+      "line": 147,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 36,
+      "file": "C:\\Users\\91875\\Documents\\Safar Sathi\\middleware\\auth.js",
+      "function": null,
+      "line": 4,
+      "method": null,
+      "native": false
+    },
+    {
+      "column": 14,
+      "file": "node:internal/modules/cjs/loader",
+      "function": "Module._compile",
+      "line": 1706,
+      "method": "_compile",
+      "native": false
+    }
+  ]
+}
